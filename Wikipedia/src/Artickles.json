@@ -1,0 +1,76 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "something",
+      "text": "it goes something like this and maybe something to go here and out",
+      "textSummary": "320",
+      "peopleSearched": "1045",
+      "rank": "Obsidian"
+    },
+    {
+      "id": "2",
+      "title": "something",
+      "text": "it goes something like this idk what to say or write bbaabb",
+      "textSummary": "320",
+      "peopleSearched": "78",
+      "rank": "Bronze"
+    },
+    {
+      "id": "3",
+      "title": "something",
+      "text": "it goes something like this solve et coagula and more",
+      "textSummary": "320",
+      "peopleSearched": "405",
+      "rank": "Diamond"
+    },
+    {
+      "id": "4",
+      "title": "something",
+      "text": "it goes something like this",
+      "textSummary": "320",
+      "peopleSearched": "176",
+      "rank": "Silver"
+    },
+    {
+      "id": "5",
+      "title": "something",
+      "text": "it goes something like this",
+      "textSummary": "320",
+      "peopleSearched": "239",
+      "rank": "Gold"
+    },
+    {
+      "id": "6",
+      "title": "something",
+      "text": "it goes something like this",
+      "textSummary": "320",
+      "peopleSearched": "121",
+      "rank": "Silver"
+    },
+    {
+      "title": "DOOM",
+      "text": "THE DOOM",
+      "textSummary": "2",
+      "peopleSearched": "0",
+      "id": "jrlvEmtHysc",
+      "rank": "Bronze"
+    },
+    {
+      "title": "DOOM",
+      "text": "there should be n word-count and 0 people searched",
+      "textSummary": 9,
+      "peopleSearched": 5000,
+      "id": "Ii5wELrGMaI",
+      "rank": "Bronze"
+    },
+    {
+      "title": "ttdddttt",
+      "text": "asddssadsdvrfaerasdads",
+      "textSummary": 1,
+      "peopleSearched": 0,
+      "id": "sUgpFB-raRg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
